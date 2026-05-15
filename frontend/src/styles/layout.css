@@ -1,0 +1,13 @@
+.sidebar {
+  background: var(--sidebar-bg);
+  border-right: 1px solid var(--border-color);
+}
+
+.header {
+  background: white;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.dashboard-content {
+  padding: 32px;
+}

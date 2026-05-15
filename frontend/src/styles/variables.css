@@ -1,0 +1,23 @@
+:root {
+
+  --bg-color: #f5f7fb;
+
+  --sidebar-bg: #ffffff;
+
+  --card-bg: #ffffff;
+
+  --primary-color: #111111;
+
+  --secondary-color: #6b7280;
+
+  --border-color: #e5e7eb;
+
+  --danger-color: #ef4444;
+
+  --success-color: #22c55e;
+
+  --shadow-sm:
+    0px 2px 8px rgba(0, 0, 0, 0.04);
+
+  --radius-xl: 20px;
+}
